@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRAVEL WORLD</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+<style>
+
+body{
+    background: linear-gradient(to bottom, #0f172a, #1e293b);
+    padding-bottom:50px;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    margin-top:25px;
+}
+
+.main-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.main-title h1{
+    color:#38bdf8;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.main-title p{
+    color:#cbd5e1;
+    font-size:16px;
+}
+
+
+
+.product-card{
+    background:#1e293b;
+    border:2px solid #38bdf8;
+    border-radius:18px;
+    padding:15px;
+    text-align:center;
+    margin-bottom:25px;
+    transition:0.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(56,189,248,0.3);
+}
+
+.product-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:12px;
+    margin-bottom:12px;
+}
+
+.product-card h4{
+    color:#e0f2fe;
+    font-size:18px;
+    font-weight:bold;
+}
+
+
+
+.info-box{
+    background:#0f172a;
+    border-left:4px solid #38bdf8;
+    color:#cbd5e1;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:35px;
+}
+
+
+.mobile-wrapper{
+    display:flex;
+    flex-direction:column;
+}
+
+@media (max-width:767px){
+
+    .row-2{
+        order:2;
+    }
+
+    .row-4{
+        order:1;
+    }
+
+    .product-card img{
+        height:180px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="main-title">
+        <h1>✈ TRAVEL WORLD ✈</h1>
+        <p>галерея путешествий и красивых мест</p>
+    </div>
+
+    <div class="info-box">
+        Адаптивный Bootstrap-макет:
+        <br>• md — в первом ряду 2 блока по 5 колонок
+        <br>• sm — во втором ряду исчезает 3 блок
+        <br>• xs — второй и четвертый ряд меняются местами
+    </div>
+
+<div class="mobile-wrapper">
+
+ 
+
+    <div class="row">
+
+        <div class="col-md-5 col-sm-6 col-xs-12">
+            <div class="product-card">
+                <img src="1.png" alt="">
+                <h4>Париж</h4>
+            </div>
+        </div>
+
+        <div class="col-md-5 col-md-offset-2 col-sm-6 col-sm-offset-0 col-xs-12">
+            <div class="product-card">
+                <img src="2.jpg" alt="">
+                <h4>Италия</h4>
+            </div>
+        </div>
+
+    </div>
+
+  
+
+    <div class="row row-2">
+
+       
+        <div class="col-md-8 col-sm-8 col-xs-12">
+            <div class="product-card">
+                <img src="3.webp" alt="">
+                <h4>Большое путешествие</h4>
+            </div>
+        </div>
+
+     
+
+        <div class="col-md-2 col-sm-2 col-xs-6">
+            <div class="product-card">
+                <img src="10.webp" alt="">
+                <h4>Тур 1</h4>
+            </div>
+        </div>
+
+       
+
+        <div class="col-md-2 hidden-sm col-xs-6">
+            <div class="product-card">
+                <img src="9.webp" alt="">
+                <h4>Тур 2</h4>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <div class="row">
+
+        <div class="col-xs-12">
+            <div class="product-card">
+                <img src="5.webp" alt="">
+                <h4>Экзотические острова</h4>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="row row-4">
+
+        <div class="col-xs-12">
+            <div class="product-card">
+                <img src="4.webp" alt="">
+                <h4>Последние предложения</h4>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+</body>
+</html>
